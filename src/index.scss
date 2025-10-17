@@ -1,0 +1,20 @@
+@use './styles/variables.scss' as *;
+
+[data-theme='dark'] {
+  background-color: $dark-bg;
+  color: $dark-text;
+}
+
+[data-theme='light'] {
+  background-color: $light-bg;
+  color: $light-text;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

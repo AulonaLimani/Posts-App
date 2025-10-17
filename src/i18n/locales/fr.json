@@ -1,0 +1,105 @@
+{
+  "app": {
+    "title": "Application de Publications",
+    "description": "Gérez vos publications facilement"
+  },
+  "nav": {
+    "posts": "Publications",
+    "createPost": "Créer une Publication"
+  },
+  "posts": {
+    "list": "Liste des Publications",
+    "create": "Créer une Publication",
+    "edit": "Modifier la Publication",
+    "view": "Voir la Publication",
+    "search": "Rechercher par titre ou auteur...",
+    "noData": "Aucune publication trouvée",
+    "loadingError": "Échec du chargement des publications",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette publication?",
+    "deleteTitle": "Supprimer la Publication",
+    "notFound": "Publication introuvable",
+    "totalItems": "Total {{total}} éléments"
+  },
+  "form": {
+    "title": "Titre",
+    "titlePlaceholder": "Entrez le titre",
+    "titleRequired": "Veuillez entrer le titre",
+    "body": "Corps",
+    "bodyPlaceholder": "Entrez le corps",
+    "bodyRequired": "Veuillez entrer le corps",
+    "author": "Auteur",
+    "authorPlaceholder": "Entrez le nom de l'auteur",
+    "authorRequired": "Veuillez entrer le nom de l'auteur",
+    "status": "Statut",
+    "statusPlaceholder": "Sélectionnez le statut",
+    "statusRequired": "Veuillez sélectionner le statut",
+    "tags": "Tags",
+    "tagsPlaceholder": "Entrez un tag",
+    "featured": "Publication en Vedette",
+    "submit": "Soumettre",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "creating": "Création...",
+    "updating": "Mise à jour..."
+  },
+  "status": {
+    "draft": "Brouillon",
+    "published": "Publié",
+    "archived": "Archivé"
+  },
+  "actions": {
+    "view": "Voir",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "back": "Retour",
+    "confirm": "Confirmer",
+    "search": "Rechercher"
+  },
+  "theme": {
+    "toggle": "Changer le Thème",
+    "light": "Mode Clair",
+    "dark": "Mode Sombre"
+  },
+  "language": {
+    "select": "Langue",
+    "en": "Anglais",
+    "es": "Espagnol",
+    "fr": "Français"
+  },
+  "post": {
+    "createdAt": "Créé",
+    "updatedAt": "Mis à jour",
+    "featured": "En vedette",
+    "featuredTooltip": "Cette publication est en vedette"
+  },
+  "markdown": {
+    "editor": "Éditeur (Markdown)",
+    "preview": "Aperçu",
+    "emptyPreview": "Écrivez quelque chose pour voir l'aperçu..."
+  },
+  "notifications": {
+    "createSuccess": "Publication créée avec succès",
+    "updateSuccess": "Publication mise à jour avec succès",
+    "deleteSuccess": "Publication supprimée avec succès",
+    "createError": "Échec de la création de la publication",
+    "updateError": "Échec de la mise à jour de la publication",
+    "deleteError": "Échec de la suppression de la publication"
+  },
+  "errors": {
+    "postNotFound": "Publication introuvable",
+    "saveFailed": "Échec de l'enregistrement des publications",
+    "themeContextError": "useTheme doit être utilisé dans un ThemeProvider"
+  },
+  "validation": {
+    "titleRequired": "Veuillez entrer le titre",
+    "titleMin": "Le titre doit contenir au moins 3 caractères",
+    "titleMax": "Le titre doit contenir moins de 200 caractères",
+    "bodyRequired": "Veuillez entrer le contenu",
+    "bodyMin": "Le contenu doit contenir au moins 10 caractères",
+    "authorRequired": "Veuillez entrer le nom de l'auteur",
+    "authorMin": "Le nom de l'auteur doit contenir au moins 2 caractères",
+    "authorMax": "Le nom de l'auteur doit contenir moins de 100 caractères",
+    "statusInvalid": "Statut invalide",
+    "statusRequired": "Veuillez sélectionner un statut"
+  }
+}

@@ -1,0 +1,92 @@
+@use '../../styles/variables.scss' as *;
+
+.container {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  @media (max-width: 768px) {
+    gap: 12px;
+  }
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+
+  @media (max-width: 992px) {
+    font-size: 24px;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 20px;
+    width: 100%;
+  }
+
+  @media (max-width: 576px) {
+    font-size: 18px;
+  }
+}
+
+.searchBar {
+  max-width: 400px;
+  width: 100%;
+
+  @media (max-width: 992px) {
+    max-width: 350px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+  }
+}
+
+.actionsCell {
+  display: flex;
+  gap: 8px;
+
+  @media (max-width: 576px) {
+    gap: 4px;
+
+    button {
+      padding: 4px;
+    }
+  }
+}
+
+.titleCell {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  padding-right: 24px;
+}
+
+.titleText {
+  flex: 1;
+  word-break: word-break;
+
+  @media (max-width: 576px) {
+    font-size: 14px;
+  }
+}
+
+.featuredStar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 14px;
+  color: $star-color;
+  cursor: help;
+}
+
+.tagsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}

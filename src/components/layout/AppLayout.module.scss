@@ -1,0 +1,147 @@
+@use '../../styles/variables.scss' as *;
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+
+  &.light {
+    background: $light-header-bg;
+    border-bottom: 1px solid $light-border-lighter;
+  }
+
+  &.dark {
+    background: $dark-header-bg;
+    border-bottom: 1px solid $dark-border-light;
+  }
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+  min-width: 0;
+
+  @media (max-width: 992px) {
+    gap: 16px;
+  }
+
+  @media (max-width: 768px) {
+    gap: 12px;
+  }
+}
+
+.title {
+  margin: 0;
+  white-space: nowrap;
+  font-size: 20px;
+
+  &.light {
+    color: $light-text;
+  }
+
+  &.dark {
+    color: $dark-text;
+  }
+
+  @media (max-width: 992px) {
+    font-size: 18px;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 16px;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 14px;
+  }
+}
+
+.menu {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+}
+
+.desktopMenu {
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  @media (max-width: 576px) {
+    gap: 8px;
+  }
+}
+
+.languageSelect {
+  width: 120px;
+
+  @media (max-width: 992px) {
+    width: 100px;
+  }
+
+  @media (max-width: 768px) {
+    width: 90px;
+  }
+
+  @media (max-width: 576px) {
+    width: 80px;
+  }
+}
+
+.themeButton {
+  @media (max-width: 576px) {
+    padding: 4px 8px;
+  }
+}
+
+.mobileMenuButton {
+  display: none;
+
+  @media (max-width: 768px) {
+    display: inline-flex;
+  }
+
+  @media (max-width: 576px) {
+    padding: 4px 8px;
+  }
+}
+
+.mobileDrawer {
+  .drawerMenu {
+    border: none;
+  }
+}
+
+.content {
+  padding: 24px;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+
+  @media (max-width: 1200px) {
+    max-width: 100%;
+    padding: 20px;
+  }
+
+  @media (max-width: 768px) {
+    padding: 16px;
+  }
+
+  @media (max-width: 576px) {
+    padding: 12px;
+  }
+}

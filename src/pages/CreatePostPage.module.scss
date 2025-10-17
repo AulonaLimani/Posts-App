@@ -1,0 +1,27 @@
+.pageContainer {
+  width: 100%;
+}
+
+.backButton {
+  margin-bottom: 16px;
+}
+
+.pageTitle {
+  margin-bottom: 24px;
+  font-size: 28px;
+
+  @media (max-width: 992px) {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+
+  @media (max-width: 576px) {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+}
